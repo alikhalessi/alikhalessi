@@ -18,7 +18,7 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 | --- | --- | --- |
 | Visual SDD Canvas | Research-oriented prototype; thesis direction | [Case study](visual-sdd.md) |
 | HealthTech Longevity Agent Lab | Experimental prototype, not a medical tool | [Architecture](https://github.com/alikhalessi/healthtech-longevity-agent-lab/blob/main/docs/ARCHITECTURE.md) |
-| Geopolitical Forecasting | Exploratory comparison of different data representations and model architectures | [Methodology](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/docs/methodology.md) |
+| Geopolitical Forecasting | Exploratory comparison documented in methodology; public runnable artifacts are not yet available | [Methodology](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/docs/methodology.md) |
 | Deep Learning & Foundation Models | Coursework and computational experiments | [Repository](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) |
 
 Additional coursework and platform engineering projects are not featured here until their publication scope and project status have been reviewed.
