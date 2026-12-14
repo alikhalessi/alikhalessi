@@ -4,15 +4,30 @@
 
 ## Research direction
 
-How can AI-enabled systems and multi-sided digital platforms be designed, evaluated and governed to support reliable technology, stakeholder participation and sustainable value creation?
+**How can AI-enabled multi-sided digital platforms be designed, evaluated and governed to manage competing stakeholder interests, enable meaningful participation and support fair, sustainable value creation?**
+
+This overarching research interest connects the technical design of AI-assisted systems with the organizational and economic dynamics of digital platforms. It is a research agenda, not a finalized doctoral proposal.
 
 ## Platform research and entrepreneurship
 
-My research interests include digital platform business models, multi-sided markets, platform ecosystems, stakeholder value creation, platform governance and AI-supported decision-making. My MBA research on stakeholder needs in platform work provides a starting point for this direction.
+My research interests include digital platform business models, multi-sided markets, platform ecosystems, stakeholder theory and stakeholder management, platform governance and AI-supported decision-making. My MBA research on stakeholder needs in platform work provides a starting point for this direction.
 
 My entrepreneurial ambition is to build digital platforms as ventures while studying their design, governance and evolution through rigorous research. I am interested in design science research, case studies and longitudinal evaluation as possible approaches, subject to the research question and appropriate academic supervision.
 
-Potential questions include how stakeholder feedback influences platform rules, how AI-supported governance balances competing stakeholder needs, and how platform design choices affect participation and value creation.
+### Stakeholder management and sustainable platform governance
+
+I am interested in why platform governance succeeds or fails when stakeholder groups have different objectives, bargaining power, risks and expectations. I want to study not only whether stakeholders can express their needs, but whether their input actually influences decisions and outcomes.
+
+| Research dimension | Questions of interest |
+| --- | --- |
+| Stakeholder identification and management | Who participates, who is affected, whose interests are represented and whose voices are missing? |
+| Conflicting interests and power asymmetries | Where do incentives, costs, risks and decision rights diverge between platform owners, service providers, customers and other affected groups? |
+| Stakeholder voice and influence | When does stakeholder feedback change rules or decisions, and when is it heard without meaningful effect? |
+| Adaptive and AI-supported governance | How might feedback, transparent decision processes and human oversight help governance respond to changing needs and trade-offs? |
+| Value creation and distribution | How are benefits, costs and risks distributed, and what makes that distribution perceived as fair? |
+| Sustainable platform business models | Under what conditions can a platform remain economically viable, socially responsible and environmentally sustainable where relevant over time? |
+
+Balance does not imply identical outcomes or the elimination of conflict. The research interest is in how governance identifies, negotiates and evaluates trade-offs, including when a proposed solution fails. Potential empirical studies would define outcomes and sustainability measures explicitly rather than assuming that commercial growth demonstrates stakeholder welfare.
 
 A founder's access to a venture can enable rich observations, but commercial incentives can introduce bias. Future studies would require explicit separation of commercial and research decisions, appropriate ethics and consent, privacy safeguards, transparent disclosure of the founder-researcher role, and independent scrutiny where feasible. These are research interests and methodological intentions, not claims of completed studies.
 
