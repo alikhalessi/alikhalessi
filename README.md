@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/research-banner.svg" alt="Ali Khalessi — Human-centred AI systems, engineering, research and governance" width="100%">
+<img src="./assets/research-banner.svg" alt="Ali Khalessi — AI systems and digital platforms, engineering, governance and entrepreneurship" width="100%">
 
 [ORCID](https://orcid.org/0009-0002-3151-4605) · [Publication](https://doi.org/10.23978/inf.192135) · [LinkedIn](https://www.linkedin.com/in/alikhalessi/) · [Research portfolio](./portfolio/README.md)
 </div>
