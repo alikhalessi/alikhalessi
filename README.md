@@ -16,7 +16,7 @@ My interests lie at the intersection of artificial intelligence, software engine
 
 ## Academic publications
 
-Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of young adults’ credibility assessment of AI-generated and unreliable information](https://doi.org/10.23978/inf.192135). *Informaatiotutkimus, 45*(3–4), 122–126.
+Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of young adults’ credibility assessment of AI-generated and unreliable information](https://doi.org/10.23978/inf.192135). *Informaatiotutkimus, 45*(3-4), 122-126.
 
 ## Selected public projects
 
@@ -34,7 +34,7 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 
 ## Education
 
-- **MSc, Information Technology** — Åbo Akademi University (ongoing)
+- **MSc, Information Technology** - Åbo Akademi University (ongoing)
 - **MBA, International Business Management** - Lapland University of Applied Sciences
 - **Advanced Diploma, Big Data Analytics** - Arcada University of Applied Sciences
 - **BBA, Business Information Technology** - Lapland University of Applied Sciences
