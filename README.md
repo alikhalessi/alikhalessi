@@ -4,9 +4,9 @@
 [ORCID](https://orcid.org/0009-0002-3151-4605) · [Publication](https://doi.org/10.23978/inf.192135) · [LinkedIn](https://www.linkedin.com/in/alikhalessi/) · [Research portfolio](./portfolio/README.md)
 </div>
 
-I am an MSc Information Technology student at Åbo Akademi University, with an MBA in International Business Management (Digital Business Management). My research interests connect AI-assisted software engineering, information systems and digital platform business models. I explore how AI-enabled systems and multi-sided platforms can be designed, evaluated and governed to remain reliable, transparent and aligned with stakeholder needs.
+I am an MSc Information Technology student at Åbo Akademi University, with an MBA in International Business Management (Digital Business Management). My research connects information systems, multi-sided digital platform business models and AI-assisted software engineering. I explore how reliable AI-enabled systems and digital platforms can be designed and governed to address competing stakeholder interests, enable meaningful participation and support fair, sustainable value creation.
 
-My entrepreneurial ambition is to build digital platforms and study them systematically as research artifacts and, where appropriate, real-world ventures.
+My entrepreneurial ambition is to build digital platforms and study their design, governance and evolution systematically through real-world venture development.
 
 ## Academic publication
 
@@ -15,7 +15,7 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 ## Research focus
 
 **AI-assisted software engineering** · **AI reliability and context**  
-**Digital platforms, multi-sided business models and governance** · **Experimental AI and HPC**
+**Multi-sided platforms, stakeholder management and governance** · **Experimental AI and HPC**
 
 [View the research map](./assets/research-map.svg) · [Research directions and evidence](./portfolio/README.md)
 
@@ -30,7 +30,7 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 
 ## Research and entrepreneurial direction
 
-I am interested in stakeholder value creation, platform governance and AI-supported decision-making, and in using iterative venture development to investigate these questions. Commercial progress and research evidence are distinct; empirical claims require appropriate study design and evaluation.
+I am particularly interested in stakeholder theory, conflicts of interest, power and value asymmetries, and AI-supported platform governance. My goal is to investigate how stakeholder voice can influence platform rules and how competing needs can be balanced without sacrificing long-term platform viability. Commercial progress and research evidence remain distinct.
 
 [Platform research and entrepreneurship](./portfolio/README.md#platform-research-and-entrepreneurship)
 
