@@ -30,10 +30,10 @@ My interests lie at the intersection of artificial intelligence, software engine
 
 ## Education
 
-- **MSc, Information Technology** — Åbo Akademi University (ongoing)
-- **MBA, International Business Management** — Lapland University of Applied Sciences
-- **Advanced Diploma, Big Data Analytics** — Arcada University of Applied Sciences
-- **BBA, Business Information Technology** — Lapland University of Applied Sciences
+- **MSc, Information Technology** - Åbo Akademi University (ongoing)
+- **MBA, International Business Management** - Lapland University of Applied Sciences
+- **Advanced Diploma, Big Data Analytics** - Arcada University of Applied Sciences
+- **BBA, Business Information Technology** - Lapland University of Applied Sciences
 
 ## Connect
 
