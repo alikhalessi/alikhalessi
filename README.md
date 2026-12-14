@@ -1,45 +1,67 @@
-# Ali Khalessi
+<div align="center">
 
-**AI Systems · Software Engineering · Applied Research**
+<img src="./assets/research-banner.svg" alt="Ali Khalessi — Human-centred AI systems, engineering, research and governance" width="100%">
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--3151--4605-4A7C28?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-3151-4605)
+[![Publication](https://img.shields.io/badge/Publication-DOI-147D82?style=flat-square)](https://doi.org/10.23978/inf.192135)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square)](https://www.linkedin.com/in/alikhalessi/)
+
+[Research](#research-focus) · [Publication](#academic-publication) · [Projects](#selected-research--engineering-projects) · [Education](#education)
+
+</div>
+
+## About
 
 I am an MSc Information Technology student at Åbo Akademi University, with an MBA in International Business Management (Digital Business Management) and a background in information technology and data analytics.
 
-My interests lie at the intersection of artificial intelligence, software engineering and information systems. I am particularly interested in how AI-assisted systems can become more reliable, transparent and aligned with human intent.
+My work explores how AI-assisted systems can be designed, evaluated and governed to remain reliable, transparent and aligned with human intent. I combine software prototyping, empirical evaluation and an information systems perspective.
 
-## Research interests
+## Research focus
 
-- AI-assisted software engineering and specification-driven development
-- Large language models, retrieval-augmented generation (RAG) and context engineering
-- AI assurance, governance and stakeholder participation
-- Multi-sided digital platforms and information systems
-- Deep learning, high-performance computing and experimental evaluation
+<img src="./assets/research-map.svg" alt="Four research areas: AI-assisted software engineering; AI reliability and context; platforms and governance; experimental AI and HPC" width="100%">
 
-## Academic publications
+## Academic publication
 
-Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of young adults’ credibility assessment of AI-generated and unreliable information](https://doi.org/10.23978/inf.192135). *Informaatiotutkimus, 45*(3-4), 122-126.
+**Khalessi, A. (2026).** [Navigating the synthetic web. A descriptive review of young adults’ credibility assessment of AI-generated and unreliable information](https://doi.org/10.23978/inf.192135). *Informaatiotutkimus, 45*(3–4), 122–126.
 
-## Selected public projects
+[Read the publication](https://doi.org/10.23978/inf.192135) · [ORCID](https://orcid.org/0009-0002-3151-4605)
 
-| Project | Focus |
-| --- | --- |
-| [Visual SDD Canvas](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT) | Visual specification-driven development, human oversight and reviewable software design workflows. |
-| [Geopolitical Forecasting with Deep Learning](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning) | Exploratory HPC-based forecasting experiments using GDELT data; comparison of focused and large-scale data representations. |
-| [Deep Learning and Foundation Models](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) | PyTorch coursework and experiments on CSC Puhti, including neural network evaluation and transfer learning. |
+## Selected research & engineering projects
 
-## Current research and learning
+| Project | Research or engineering focus | Evidence |
+| --- | --- | --- |
+| [**Visual SDD Canvas**](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT) | Human-centred specification-driven development, traceability and human oversight. Research prototype. | [Release evidence](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT/blob/main/docs/SPRINT_07_RELEASE_EVIDENCE.md) |
+| [**Nordljud**](https://github.com/alikhalessi/nordljud-software-construction) | Course-based comparative experience report on Vibe Coding, God Mode prompting and SDD. | [Acceptance matrix](https://github.com/alikhalessi/nordljud-software-construction/blob/main/evaluation/COMPARATIVE_ACCEPTANCE_MATRIX_2026-10-14.md) |
+| [**HealthTech Longevity Agent Lab**](https://github.com/alikhalessi/healthtech-longevity-agent-lab) | Experimental evidence grading, credibility assessment and structured LLM evaluation; not a clinical tool. | [Architecture](https://github.com/alikhalessi/healthtech-longevity-agent-lab/blob/main/docs/ARCHITECTURE.md) |
+| [**Geopolitical Forecasting**](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning) | Exploratory comparison of GRU and MLP forecasting approaches on CSC Puhti. | [Methodology](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/docs/methodology.md) |
+| [**Deep Learning & Foundation Models**](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) | PyTorch coursework, neural network evaluation and transfer learning on HPC infrastructure. | [Experiments](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) |
 
-- MSc thesis direction: visual specification-driven development for non-technical stakeholder participation in AI-assisted software engineering.
-- Exploring multi-model RAG architectures, context reliability and evaluation methods.
-- Developing my skills in reproducible research, software quality and AI system evaluation.
+## Current research & learning
+
+- **MSc thesis direction:** Visual specification-driven development for non-technical stakeholder participation in AI-assisted software engineering.
+- **Exploratory direction:** Multi-model retrieval-augmented generation (RAG), context reliability and evaluation.
+- **Methodological development:** Reproducible experiments, software quality and AI system evaluation.
+
+## Research toolkit
+
+**AI & data:** Python · PyTorch · Jupyter · LLM APIs
+
+**Software engineering:** TypeScript · React · Next.js · FastAPI · Git · GitHub Actions
+
+**Computational research:** CSC Puhti · HPC workflows · experimental evaluation
 
 ## Education
 
-- **MSc, Information Technology** - Åbo Akademi University (ongoing)
-- **MBA, International Business Management** - Lapland University of Applied Sciences
-- **Advanced Diploma, Big Data Analytics** - Arcada University of Applied Sciences
-- **BBA, Business Information Technology** - Lapland University of Applied Sciences
+| Programme | Institution |
+| --- | --- |
+| MSc, Information Technology (ongoing) | Åbo Akademi University |
+| MBA, International Business Management | Lapland University of Applied Sciences |
+| Advanced Diploma, Big Data Analytics | Arcada University of Applied Sciences |
+| BBA, Business Information Technology | Lapland University of Applied Sciences |
 
 ## Academic & professional profiles
 
-- [ORCID: 0009-0002-3151-4605](https://orcid.org/0009-0002-3151-4605)
-- [LinkedIn](https://www.linkedin.com/in/alikhalessi/)
+I welcome academic discussions and research collaboration in AI-assisted software engineering, AI assurance and information systems.
+
+[ORCID](https://orcid.org/0009-0002-3151-4605) · [Published research](https://doi.org/10.23978/inf.192135) · [LinkedIn](https://www.linkedin.com/in/alikhalessi/)
+
