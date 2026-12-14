@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
-<title id="title">Four connected research areas</title><desc id="desc">AI-assisted software engineering, AI assurance, information systems and computational AI.</desc>
+<title id="title">Four connected research areas</title><desc id="desc">AI-assisted software engineering, AI assurance, digital platforms and entrepreneurship, and computational AI.</desc>
 <rect width="1200" height="430" rx="18" fill="#0b172a"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="40" y="49" fill="#86e4dc" font-size="15" font-weight="bold" letter-spacing="2">RESEARCH MAP</text>
 <text x="40" y="83" fill="#f3f7ff" font-size="26" font-weight="bold">Design → Build → Evaluate → Govern</text>
 <g fill="#142d43" stroke="#37566b"><rect x="40" y="108" width="550" height="135" rx="10"/><rect x="610" y="108" width="550" height="135" rx="10"/><rect x="40" y="258" width="550" height="135" rx="10"/><rect x="610" y="258" width="550" height="135" rx="10"/></g>
 <g font-size="15" fill="#86e4dc" font-weight="bold"><text x="64" y="138">01 / ENGINEERING</text><text x="634" y="138">02 / ASSURANCE</text><text x="64" y="288">03 / INFORMATION SYSTEMS</text><text x="634" y="288">04 / COMPUTATIONAL AI</text></g>
-<g font-size="24" fill="#f3f7ff" font-weight="bold"><text x="64" y="173">AI-assisted software engineering</text><text x="634" y="173">AI reliability and context</text><text x="64" y="323">Platforms and governance</text><text x="634" y="323">Experimental AI and HPC</text></g>
-<g font-size="17" fill="#b9ccdc"><text x="64" y="207">Visual SDD · Nordljud</text><text x="634" y="207">Credibility research · HealthTech Lab</text><text x="64" y="357">Stakeholder participation · Platform design</text><text x="634" y="357">Forecasting · PyTorch · CSC Puhti</text></g>
+<g font-size="24" fill="#f3f7ff" font-weight="bold"><text x="64" y="173">AI-assisted software engineering</text><text x="634" y="173">AI reliability and context</text><text x="64" y="323">Multi-sided digital platforms</text><text x="634" y="323">Experimental AI and HPC</text></g>
+<g font-size="17" fill="#b9ccdc"><text x="64" y="207">Visual SDD · Specification design</text><text x="634" y="207">Credibility research · HealthTech Lab</text><text x="64" y="357">Business models · Governance · Entrepreneurship</text><text x="634" y="357">Forecasting · PyTorch · CSC Puhti</text></g>
 <g stroke="#42d4c7" stroke-width="3"><path d="M40 118V233M610 118V233M40 268V383M610 268V383"/></g></g></svg>
