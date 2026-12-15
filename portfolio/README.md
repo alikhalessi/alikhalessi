@@ -41,12 +41,14 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 
 | Artifact | Scope | Start here |
 | --- | --- | --- |
-| Visual SDD Canvas | Research-oriented prototype; thesis direction | [Case study](visual-sdd.md) |
-| HealthTech Longevity Agent Lab | Experimental prototype, not a medical tool | [Architecture](https://github.com/alikhalessi/healthtech-longevity-agent-lab/blob/main/docs/ARCHITECTURE.md) |
-| Geopolitical Forecasting | Exploratory comparison documented in methodology; public runnable artifacts are not yet available | [Methodology](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/docs/methodology.md) |
-| Deep Learning & Foundation Models | Coursework and computational experiments | [Repository](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) |
+| [Visual SDD Canvas](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT) | Research-oriented prototype; thesis direction | [Case study](visual-sdd.md) |
+| [SetPilot Research Case Study](https://github.com/alikhalessi/SetPilot-Research-Case-Study) | Prospective research agenda and entrepreneurial platform; no completed empirical evaluation claimed | [Research design](https://github.com/alikhalessi/SetPilot-Research-Case-Study/blob/main/docs/research-design.md) · [Stakeholder governance](https://github.com/alikhalessi/SetPilot-Research-Case-Study/blob/main/docs/stakeholder-governance.md) |
+| [AI-Assisted Software Engineering Comparative Study](https://github.com/alikhalessi/ai-assisted-software-engineering-comparative-study) | Retrospective, descriptive coursework summary; not a controlled experiment or runnable benchmark | [Results and limitations](https://github.com/alikhalessi/ai-assisted-software-engineering-comparative-study/blob/main/docs/results-and-limitations.md) |
+| [HealthTech Longevity Agent Lab](https://github.com/alikhalessi/healthtech-longevity-agent-lab) | Experimental prototype, not a medical tool | [Architecture](https://github.com/alikhalessi/healthtech-longevity-agent-lab/blob/main/docs/ARCHITECTURE.md) |
+| [Geopolitical Forecasting](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning) | Exploratory comparison documented in methodology; public runnable artifacts are not yet available | [Reproducibility status](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/REPRODUCIBILITY.md) |
+| [Deep Learning & Foundation Models](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) | Coursework and computational experiments; independent rerun pending | [Reproducibility checklist](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models/blob/main/REPRODUCIBILITY.md) |
 
-Additional coursework and platform engineering artifacts are not featured here until their publication scope and project status have been reviewed.
+SetPilot's public research case and the comparative study are separate, documentation-only summaries. They do not distribute the commercial application, original coursework code or educational datasets. The public portfolio distinguishes research intentions, reported observations and independently reproducible evidence.
 
 ## Research toolkit
 
