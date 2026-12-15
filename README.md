@@ -4,7 +4,7 @@
 [ORCID](https://orcid.org/0009-0002-3151-4605) · [Publication](https://doi.org/10.23978/inf.192135) · [LinkedIn](https://www.linkedin.com/in/alikhalessi/) · [Research portfolio](./portfolio/README.md)
 </div>
 
-I am an MSc Information Technology student at Åbo Akademi University, with an MBA in International Business Management (Digital Business Management). My research connects information systems, multi-sided digital platform business models and AI-assisted software engineering. I explore how reliable AI-enabled systems and digital platforms can be designed and governed to address competing stakeholder interests, enable meaningful participation and support fair, sustainable value creation.
+I am an MSc Information Technology student at Åbo Akademi University, with an MBA in International Business Management (Digital Business Management). My research interests connect information systems, multi-sided digital platform business models and AI-assisted software engineering. I explore how reliable AI-enabled systems and digital platforms can be designed and governed to address competing stakeholder interests, enable meaningful participation and support fair, sustainable value creation.
 
 My entrepreneurial ambition is to build digital platforms and study their design, governance and evolution systematically through real-world venture development.
 
@@ -23,10 +23,12 @@ Khalessi, A. (2026). [Navigating the synthetic web. A descriptive review of youn
 
 | Project | Evidence |
 | --- | --- |
-| [Visual SDD Canvas](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT) — human-centred specification-driven development | [Research case study](./portfolio/visual-sdd.md) · [Sprint 10 release record](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT/blob/main/docs/SPRINT_10_RELEASE_RECORD.md) |
+| [Visual SDD Canvas](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT) — research prototype for human-centred specification-driven development | [Case study](./portfolio/visual-sdd.md) · [Release evidence](https://github.com/alikhalessi/Visual-SDD-Canvas-GPT/blob/main/docs/SPRINT_10_RELEASE_RECORD.md) |
+| [SetPilot Research Case Study](https://github.com/alikhalessi/SetPilot-Research-Case-Study) — multi-sided platforms, stakeholder conflicts and sustainable governance; proposed research case | [Governance framework](https://github.com/alikhalessi/SetPilot-Research-Case-Study/blob/main/docs/stakeholder-governance.md) |
+| [AI-Assisted Software Engineering Comparative Study](https://github.com/alikhalessi/ai-assisted-software-engineering-comparative-study) — descriptive coursework comparison of Vibe Coding, God Mode and SDD | [Results and limitations](https://github.com/alikhalessi/ai-assisted-software-engineering-comparative-study/blob/main/docs/results-and-limitations.md) |
 | [HealthTech Longevity Agent Lab](https://github.com/alikhalessi/healthtech-longevity-agent-lab) — experimental AI evidence grading | [Architecture](https://github.com/alikhalessi/healthtech-longevity-agent-lab/blob/main/docs/ARCHITECTURE.md) |
-| [Geopolitical Forecasting](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning) — exploratory deep learning on CSC Puhti | [Methodology](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/docs/methodology.md) |
-| [Deep Learning & Foundation Models](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) — PyTorch coursework and HPC experiments | [Notebooks](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) |
+| [Geopolitical Forecasting](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning) — exploratory HPC study; documentation-only public artifact | [Reproducibility status](https://github.com/alikhalessi/geopolitical-forecasting-deep-learning/blob/main/REPRODUCIBILITY.md) |
+| [Deep Learning & Foundation Models](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models) — PyTorch coursework and HPC notebooks | [Reproducibility checklist](https://github.com/alikhalessi/Deep-Learning-and-Foundation-Models/blob/main/REPRODUCIBILITY.md) |
 
 ## Research and entrepreneurial direction
 
